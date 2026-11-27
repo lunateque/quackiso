@@ -1,6 +1,6 @@
 # Submit this file to duckdb/community-extensions at
 # extensions/quackiso/description.yml
-# `ref` is the tagged release commit in tempoloss/quackiso.
+# `ref` is the tagged release commit in lunateque/quackiso.
 extension:
   name: quackiso
   description: Query ISO 20022 (camt, pacs, pain) and SWIFT MT financial messages as SQL
@@ -9,12 +9,12 @@ extension:
   build: cargo
   license: MIT
   maintainers:
-    - tempoloss
+    - lunateque
   excluded_platforms: "windows_amd64_rtools;windows_amd64_mingw;linux_amd64_musl;wasm_mvp;wasm_eh;wasm_threads"
   requires_toolchains: "rust;python3"
 
 repo:
-  github: tempoloss/quackiso
+  github: lunateque/quackiso
   ref: 686d46679c923f6c8895ddcc7e8e50dbb45f8dba
 
 docs:
